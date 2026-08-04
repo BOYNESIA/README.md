@@ -1,0 +1,76 @@
+/* =======================================
+   BOYNESIA CLOUD THEME
+   Premium Blue + Dark
+======================================= */
+
+:root{
+    --primary:#2563EB;
+    --primary-hover:#1D4ED8;
+    --secondary:#3B82F6;
+
+    --bg:#0F172A;
+    --bg-card:#111827;
+    --bg-sidebar:#020617;
+
+    --border:#1E293B;
+
+    --text:#F8FAFC;
+    --text-muted:#94A3B8;
+
+    --success:#22C55E;
+    --danger:#EF4444;
+}
+
+/* Background */
+body{
+    background:var(--bg)!important;
+    color:var(--text)!important;
+}
+
+/* Sidebar */
+.sidebar{
+    background:var(--bg-sidebar)!important;
+    border-right:1px solid var(--border);
+}
+
+/* Card */
+.card{
+    background:var(--bg-card)!important;
+    border:1px solid var(--border)!important;
+    border-radius:16px!important;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+}
+
+/* Button */
+.btn-primary{
+    background:var(--primary)!important;
+    border:none!important;
+}
+
+.btn-primary:hover{
+    background:var(--primary-hover)!important;
+}
+
+/* Table */
+.table{
+    color:var(--text)!important;
+}
+
+/* Input */
+input,
+textarea,
+select{
+    background:#1E293B!important;
+    color:white!important;
+    border:1px solid var(--border)!important;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--primary);
+    border-radius:10px;
+}
